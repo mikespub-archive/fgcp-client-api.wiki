@@ -4,4 +4,4 @@
 
 See for example a [simple REST API in action](http://mikespub.appspot.com/cloud/fujitsu/rest)
 
-[![](http://mikespub.appspot.com/cloud/fujitsu/mobile.png)](http://mikespub.appspot.com/cloud/fujitsu/mobile.html)
+[![Mobile Client using REST API](http://mikespub.appspot.com/cloud/fujitsu/mobile.png)](http://mikespub.appspot.com/cloud/fujitsu/mobile.html)
