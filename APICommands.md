@@ -1,6 +1,6 @@
 # API Commands for the Fujitsu Global Cloud Platform (FGCP) #
 
-**The following list gives an overview of all low-level API Commands supported by the XML-RPC API version 2011-01-31 of the Fujitsu Global Cloud Platform that can be used by your scripts. They are grouped by logical "resource type" for presentation purposes only.**
+**The following list gives an overview of all low-level API Commands supported by the XML-RPC API version 2015-01-30 of the Fujitsu Global Cloud Platform that can be used by your scripts. They are grouped by logical "resource type" for presentation purposes only.**
 
 Reference: [Fujitsu Cloud API Design](http://fenics.fujitsu.com/outsourcingservice/downloads/brochures/fj-cloud-api-design.pdf)
 
