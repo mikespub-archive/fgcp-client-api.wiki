@@ -26,6 +26,7 @@ vsystem.show_status()
 
 Note: this client API library provides higher-level [Client Methods](ClientMethods), intermediate [Resource Actions](ResourceActions) and lower-level [API Commands](APICommands).
 
+You can also register FGCP as a [Third Party Driver](LibcloudDriver) and access it using the Apache Libcloud APIs.
 
 ---
 
