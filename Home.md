@@ -1,10 +1,13 @@
-# Client API library for the Fujitsu Global Cloud Platform (FGCP) #
+# Client API library for the Fujitsu Cloud Service S5 (*) #
 using XML-RPC API Version 2015-01-30
 
 ---
+(*) aka Fujitsu Cloud IaaS Trusted Public S5 (TPS5) or Fujitsu Global Cloud Platform (FGCP)
+
+Note: this cloud service has been around for 8+ years and is being fazed out in favor of the [Fujitsu Cloud Service K5](https://www.fujitsu.com/global/services/hybrid-cloud/platforms/k5/)
 
 ## Using this library ##
-If you already have access to the Fujitsu Global Cloud Platform (FGCP), have a look at the demo script:
+If you already have access to the Fujitsu Cloud Service S5, have a look at the demo script:
 
 > `Usage: fgcp_demo.py [pem_file] [region]`
 
@@ -35,11 +38,13 @@ You can also register FGCP as a [Third Party Driver](LibcloudDriver) and access 
 ![http://mikespub.net/fgcp_client_api.png](http://mikespub.net/fgcp_client_api.png)
 
 Service Portal
-  * for Australia and New Zealand: http://globalcloud.fujitsu.com.au/
-  * for Central Europe (CEMEA&I): http://globalcloud.de.fujitsu.com/
-  * for Japan: http://oviss.jp.fujitsu.com/
-  * for Singapore, Malaysia, Indonesia, Thailand and Vietnam: http://globalcloud.sg.fujitsu.com/
-  * for the UK and Ireland: http://globalcloud.uk.fujitsu.com/
+  * for Australia and New Zealand: https://globalcloud.fujitsu.com.au/
+  * for Central Europe (CEMEA&I): https://globalcloud.de.fujitsu.com/
+  * for Japan (East): https://oviss.jp.fujitsu.com/
+  * for Japan (West): https://oviss2.jp.fujitsu.com/
+  * for Singapore, Malaysia, Indonesia, Thailand and Vietnam: https://globalcloud.sg.fujitsu.com/
+  * for the UK and Ireland (North): https://globalcloud.uk.fujitsu.com/
+  * for the UK and Ireland (East): https://globalcloud2.uk.fujitsu.com/
   * for the Americas: http://globalcloud.us.fujitsu.com/
 
 
